@@ -1,0 +1,16 @@
+﻿SUPPORT TICKET #TKT-2024-4567
+Priority: HIGH
+Status: OPEN
+Category: System Outage
+Assigned To: Rajesh Kumar
+Created: 27/05/2026 09:15 AM
+
+Issue: Production payment gateway down since 8:45 AM IST. 
+All transactions failing with timeout error. 
+Approximately 200+ customers affected.
+Urgent escalation required.
+
+Steps Taken:
+- Restarted payment service
+- Checked database connections
+- Verified SSL certificates

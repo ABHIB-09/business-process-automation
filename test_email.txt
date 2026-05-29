@@ -1,0 +1,22 @@
+﻿From: priya.sharma@enterprise.com
+To: procurement@enterprise.com, finance@enterprise.com
+CC: vikram.malhotra@enterprise.com
+Subject: Vendor Contract Renewal - Q3 2026
+Sent: 27/05/2026 10:30 AM
+
+Dear Procurement Team,
+
+We need to process the contract renewal for our IT infrastructure vendor.
+The current contract expires on 30/06/2026.
+
+Key points:
+- Vendor: CloudServe Technologies
+- Current Annual Value: ₹75,00,000
+- Proposed Revision: 8% increase
+- Renewal Term: 3 years
+
+Please review and initiate the approval process.
+
+Regards,
+Priya Sharma
+Head of IT Operations

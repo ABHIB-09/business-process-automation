@@ -1,0 +1,23 @@
+﻿SERVICE AGREEMENT
+Contract #CNT-2026-3342
+Date: 27/05/2026
+
+Parties:
+Service Provider: DataFlow Analytics Pvt Ltd
+Client: Global Retail Corporation
+
+Terms:
+- Service: AI-Powered Inventory Management System
+- Duration: 24 months from start date
+- Start Date: 15/06/2026
+- Total Value: ₹1,20,00,000
+- Payment Schedule: Quarterly
+- SLA: 99.9% uptime guaranteed
+- Support: 24/7 technical support included
+
+Conditions:
+1. Monthly performance reports required
+2. Quarterly business reviews
+3. Data privacy compliance with Indian IT Act
+4. Source code escrow agreement
+5. Non-compete clause for 12 months post-termination

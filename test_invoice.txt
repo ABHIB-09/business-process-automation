@@ -1,0 +1,12 @@
+﻿INVOICE #INV-2024-0891
+Date: 27/05/2026
+Due Date: 26/06/2026
+Total Amount: ,000.00
+Vendor: TechSolutions India Pvt Ltd
+GST: 29ABCDE1234F1Z5
+Description: Annual Cloud Infrastructure & DevOps Support
+Payment Terms: Net 30
+Line Items:
+- Cloud Services: ,000
+- DevOps Support: ,000
+- Training: ,000
